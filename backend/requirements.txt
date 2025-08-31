@@ -1,0 +1,11 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.0
+pandas==2.2.2
+pyarrow==16.1.0
+scikit-learn==1.5.0
+nltk==3.8.1
+matplotlib==3.8.4
+numpy==1.26.4
+tqdm==4.66.4
+# optional: install snscrape via pip for X/Twitter scraping without paid API
+snscrape==0.7.0.20230622
